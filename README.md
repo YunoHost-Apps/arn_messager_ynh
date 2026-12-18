@@ -21,7 +21,7 @@ Bot which enables multiple Matrix users to use a single third-party IM account o
 
 [![Automatic tests level](https://apps.yunohost.org/badge/cilevel/arn_messager)](https://ci-apps.yunohost.org/ci/apps/arn_messager/)
 
-🛠️ Upstream ARN-Messager repository: <https://code.ffdn.org/arn/arn-messager>
+🛠️ Upstream ARN-Messager repository: <https://codeberg.org/ARN/arn-messager>
 
 Pull request are welcome and should target the [`testing` branch](https://github.com/YunoHost-Apps/arn_messager_ynh/tree/testing).
 
