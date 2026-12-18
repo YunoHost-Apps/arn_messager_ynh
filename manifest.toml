@@ -15,7 +15,7 @@ maintainers = ["Gredin67","zamentur","Thatoo"]
 license = "AGPL-3.0-or-later"
 admindoc = "https://code.ffdn.org/arn/arn-messager#configuration-file"
 userdoc = "https://arn-fai.net/fr/blog/arn-messager-contact-whatsapp-sans-donner-facebook#mise-en-pratique-de-darn-messager"
-code = "https://code.ffdn.org/arn/arn-messager"
+code = "https://codeberg.org/ARN/arn-messager"
 fund = "https://don.arn-fai.net/"
 
 [integration]
